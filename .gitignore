@@ -1,0 +1,32 @@
+# ── Секрети (НІКОЛИ не комітити — скрипти читають ключі з env) ──
+.env
+.env.*
+*.key
+
+# ── Великі ваги / артефакти моделі ──
+# GitHub відхиляє файли >100 MB. Адаптер ~151 MB — тримати поза git
+# (здавати окремо: Drive/реліз, або Git LFS, або перезберегти у fp16 <100 MB).
+adapters/*.zip
+*.safetensors
+*.bin
+*.gguf
+
+# ── Python ──
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ── Jupyter ──
+.ipynb_checkpoints/
+
+# ── Локальні налаштування Claude Code ──
+.claude/settings.local.json
+
+# ── ОС / редактори ──
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
